@@ -22,7 +22,7 @@ I'm studying for a technical degree in Internet Informatics at IFPR and attendin
 
 ## Professional experience
 
-**Former Intern at Maximus Tecidos** (Sep 2026 – Dec 2026)
+**Former Intern at Maximus Tecidos** (Sep 28, 2026 – Dec 15, 2026)
 
 - Built an internal dashboard in **Node.js and Python**, with **SQLite**, that manages **hundreds of listings** across several marketplaces. Before, managing them meant logging in to each platform separately. Now the team can publish, edit, pause and delete listings, control inventory, answer customers through chat, reply to questions and reviews, and track clicks, visits and sales, all in one place.
 - Implemented an **MCP server** (Model Context Protocol) integrated with the Mercado Livre APIs and other marketplaces. Through MCP, Claude runs dashboard operations and generates analyses to support product, pricing and sales management.
