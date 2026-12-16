@@ -22,7 +22,7 @@ Estudante do Técnico em Informática para Internet no IFPR e aluno especial em 
 
 ## Experiência profissional
 
-**Ex-estagiário na Maximus Tecidos** (set. 2026 – dez. 2026)
+**Ex-estagiário na Maximus Tecidos** (28 set. 2026 – 15 dez. 2026)
 
 - Desenvolvi um painel interno em **Node.js e Python**, com **SQLite**, que gerencia **centenas de anúncios** em vários marketplaces. Antes, a gestão exigia entrar em cada plataforma separadamente. Agora a equipe pode publicar, editar, pausar e excluir anúncios, controlar o estoque, atender clientes pelo chat, responder perguntas e avaliações e acompanhar cliques, visitas e vendas em um só lugar.
 - Implementei um **servidor MCP** (Model Context Protocol) integrado às APIs do Mercado Livre e de outros marketplaces. Via MCP, o Claude executa operações do painel e gera análises para apoiar a gestão de produtos, preços e vendas.
