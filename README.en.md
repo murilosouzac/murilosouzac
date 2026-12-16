@@ -6,9 +6,9 @@
 
 **Full-stack developer** · Node.js, Python, React and REST APIs
 
-I build web dashboards, API integrations and MCP servers. Today I manage hundreds of marketplace listings with a dashboard I developed at Maximus Tecidos.
+I build web dashboards, API integrations and MCP servers. I developed a dashboard used to manage hundreds of marketplace listings at Maximus Tecidos.
 
-![Available for internship](https://img.shields.io/badge/Available_for-internship-2EA44F?style=for-the-badge)
+![Available for IT opportunities](https://img.shields.io/badge/Available_for-IT_opportunities-2EA44F?style=for-the-badge)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-murilosouzac-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murilosouzac/)
@@ -18,11 +18,11 @@ I build web dashboards, API integrations and MCP servers. Today I manage hundred
 
 ## About me
 
-I'm studying for a technical degree in Internet Informatics at IFPR and attending UTFPR as a special student in Internet Systems. My enrollment in Systems Analysis and Development (ADS) for 2027 is confirmed. I'm looking for a full-stack development internship.
+I'm studying for a technical degree in Internet Informatics at IFPR and attending UTFPR as a special student in Internet Systems. My enrollment in Systems Analysis and Development (ADS) for 2027 is confirmed. I'm looking for opportunities in full-stack development.
 
-## Current experience
+## Professional experience
 
-**Intern at Maximus Tecidos** (Sep 2026 – present)
+**Former Intern at Maximus Tecidos** (Sep 2026 – Dec 2026)
 
 - Built an internal dashboard in **Node.js and Python**, with **SQLite**, that manages **hundreds of listings** across several marketplaces. Before, managing them meant logging in to each platform separately. Now the team can publish, edit, pause and delete listings, control inventory, answer customers through chat, reply to questions and reviews, and track clicks, visits and sales, all in one place.
 - Implemented an **MCP server** (Model Context Protocol) integrated with the Mercado Livre APIs and other marketplaces. Through MCP, Claude runs dashboard operations and generates analyses to support product, pricing and sales management.
