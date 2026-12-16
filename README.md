@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 🇧🇷 **Português** &nbsp;|&nbsp; [🇺🇸 English](https://github.com/murilotecoteco/murilotecoteco/blob/main/README.en.md)
@@ -6,9 +7,9 @@
 
 **Desenvolvedor full-stack** · Node.js, Python, React e APIs REST
 
-Construo painéis web, integrações com APIs e servidores MCP. Hoje gerencio centenas de anúncios de marketplaces com um painel que desenvolvi na Maximus Tecidos.
+Construo painéis web, integrações com APIs e servidores MCP. Desenvolvi um painel utilizado na gestão de centenas de anúncios de marketplaces na Maximus Tecidos.
 
-![Disponível para estágio](https://img.shields.io/badge/Dispon%C3%ADvel_para-est%C3%A1gio-2EA44F?style=for-the-badge)
+![Disponível para oportunidades em TI](https://img.shields.io/badge/Dispon%C3%ADvel_para-oportunidades_em_TI-2EA44F?style=for-the-badge)
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-murilosouzac-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murilosouzac/)
@@ -18,11 +19,11 @@ Construo painéis web, integrações com APIs e servidores MCP. Hoje gerencio ce
 
 ## Sobre mim
 
-Estudante do Técnico em Informática para Internet no IFPR e aluno especial em Sistemas para Internet na UTFPR. Tenho matrícula confirmada em Análise e Desenvolvimento de Sistemas para 2027. Busco estágio em desenvolvimento full-stack.
+Estudante do Técnico em Informática para Internet no IFPR e aluno especial em Sistemas para Internet na UTFPR. Tenho matrícula confirmada em Análise e Desenvolvimento de Sistemas para 2027. Busco oportunidades em desenvolvimento full-stack.
 
-## Experiência atual
+## Experiência profissional
 
-**Estagiário na Maximus Tecidos** (set. 2026 – atual)
+**Estagiário na Maximus Tecidos** (set. 2026 – dez. 2026)
 
 - Desenvolvi um painel interno em **Node.js e Python**, com **SQLite**, que gerencia **centenas de anúncios** em vários marketplaces. Antes, a gestão exigia entrar em cada plataforma separadamente. Agora a equipe pode publicar, editar, pausar e excluir anúncios, controlar o estoque, atender clientes pelo chat, responder perguntas e avaliações e acompanhar cliques, visitas e vendas em um só lugar.
 - Implementei um **servidor MCP** (Model Context Protocol) integrado às APIs do Mercado Livre e de outros marketplaces. Via MCP, o Claude executa operações do painel e gera análises para apoiar a gestão de produtos, preços e vendas.
@@ -115,3 +116,4 @@ As contribuições envolvem Angular, TypeScript, Tailwind CSS, Git e Conventiona
 - [candidomurilo809@gmail.com](mailto:candidomurilo809@gmail.com)
 
 > As demos públicas são projetos educacionais. Dados, usuários e transações de demonstração estão documentados nos READMEs de cada projeto.
+```
