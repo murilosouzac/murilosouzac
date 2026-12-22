@@ -18,7 +18,13 @@ I build web dashboards, API integrations and MCP servers. I developed a dashboar
 
 ## About me
 
-I'm studying for a technical degree in Internet Informatics at IFPR and attending UTFPR as a special student in Internet Systems. My enrollment in Systems Analysis and Development (ADS) for 2027 is confirmed. I'm looking for opportunities in full-stack development.
+I'm a **graduate of IFPR**, where I completed both high school and a technical program in **Web Development (Informática para Internet)** in December 2026. I also attended UTFPR as a special student in Internet Systems in 2026 and have confirmed enrollment in **Systems Analysis and Development (ADS) at Biopark**, starting in 2027.
+
+I have professional experience in full-stack development, API integrations and process automation. At Maximus Tecidos, I built an internal dashboard used to manage hundreds of marketplace listings and implemented an MCP server integrated with marketplace APIs.
+
+I also contribute to open-source projects, with **8 merged pull requests** in Calendar, a collaborative project built with Angular and TypeScript.
+
+I'm currently seeking opportunities in software development, particularly **full-stack development**, where I can contribute to real-world projects and continue growing as a developer.
 
 ## Professional experience
 
