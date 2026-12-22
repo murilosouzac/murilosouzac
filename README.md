@@ -18,14 +18,13 @@ Construo painéis web, integrações com APIs e servidores MCP. Desenvolvi um pa
 
 ## Sobre mim
 
-Estudante do Técnico em Informática para Internet no IFPR e aluno especial em Sistemas para Internet na UTFPR. Tenho matrícula confirmada em Análise e Desenvolvimento de Sistemas para 2027. Busco oportunidades em desenvolvimento full-stack.
+Sou **Técnico em Informática para Internet pelo IFPR**, com Ensino Médio concluído. Também fui aluno especial em Sistemas para Internet na UTFPR, em 2026, e tenho matrícula confirmada em **Análise e Desenvolvimento de Sistemas no Biopark, com início em 2027**.
 
-## Experiência profissional
+Tenho experiência profissional com desenvolvimento full-stack, integração de APIs e automação de processos. Na Maximus Tecidos, desenvolvi um painel interno utilizado na gestão de centenas de anúncios em marketplaces e implementei um servidor MCP integrado às APIs dessas plataformas.
 
-**Ex-estagiário na Maximus Tecidos** (28 set. 2026 – 15 dez. 2026)
+Também contribuo com projetos open source, com **8 pull requests mesclados** em um projeto Angular e TypeScript.
 
-- Desenvolvi um painel interno em **Node.js e Python**, com **SQLite**, que gerencia **centenas de anúncios** em vários marketplaces. Antes, a gestão exigia entrar em cada plataforma separadamente. Agora a equipe pode publicar, editar, pausar e excluir anúncios, controlar o estoque, atender clientes pelo chat, responder perguntas e avaliações e acompanhar cliques, visitas e vendas em um só lugar.
-- Implementei um **servidor MCP** (Model Context Protocol) integrado às APIs do Mercado Livre e de outros marketplaces. Via MCP, o Claude executa operações do painel e gera análises para apoiar a gestão de produtos, preços e vendas.
+Busco oportunidades em desenvolvimento de software, especialmente na área **full-stack**, para contribuir com projetos reais e continuar evoluindo como desenvolvedor.
 
 ## Tecnologias
 
