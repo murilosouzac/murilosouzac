@@ -1,6 +1,6 @@
- <div align="center">
+<div align="center">
 
-🇧🇷 **Português** &nbsp;|&nbsp; [🇺🇸 English](https://github.com/murilotecoteco/murilotecoteco/blob/main/README.en.md)
+🇧🇷 **Português** &nbsp;|&nbsp; [🇺🇸 English](https://github.com/murilosouzac/murilosouzac/blob/main/README.en.md)
 
 # Olá, eu sou o Murilo
 
@@ -77,7 +77,7 @@ Busco oportunidades em desenvolvimento de software, especialmente na área **ful
 
 ## Projetos em destaque
 
-### [Gym Membership Payments](https://github.com/murilotecoteco/gym-membership-payments)
+### [Gym Membership Payments](https://github.com/murilosouzac/gym-membership-payments)
 
 Demo de assinaturas para academias com Node.js, Express, Stripe e PostgreSQL. Inclui Checkout, Billing Portal, webhooks com validação de assinatura e idempotência e testes automatizados com Jest e Supertest.
 
@@ -89,13 +89,13 @@ Pipeline ETL em Python que coleta dados do SIROS/ANAC, deduplica registros e gra
 
 [Demo](https://sirosdashboard.vercel.app/)
 
-### [Solar CME Monitor](https://github.com/murilotecoteco/cme-dashboard)
+### [Solar CME Monitor](https://github.com/murilosouzac/cme-dashboard)
 
 Painel em React para monitorar ejeções de massa coronal com dados da NASA DONKI, histórico persistido no PostgreSQL e uma Edge Function em TypeScript para consultar a API.
 
 [Demo](https://solar-cme-monitor.vercel.app/)
 
-### [MGMOTORS](https://github.com/murilotecoteco/MGMOTORS)
+### [MGMOTORS](https://github.com/murilosouzac/MGMOTORS)
 
 Marketplace educacional de veículos com anúncios, filtros, autenticação, PostgreSQL com RLS, Storage privado, chat em tempo real e painel administrativo.
 
