@@ -22,7 +22,7 @@ Sou **Técnico em Informática para Internet pelo IFPR**, com Ensino Médio conc
 
 Tenho experiência profissional com desenvolvimento full-stack, integração de APIs e automação de processos. Na Maximus Tecidos, desenvolvi um painel interno utilizado na gestão de centenas de anúncios em marketplaces e implementei um servidor MCP integrado às APIs dessas plataformas.
 
-Também contribuo com projetos open source, com **8 pull requests mesclados** em um projeto Angular e TypeScript.
+Também contribuo com projetos open source, com **10 pull requests mesclados** em um projeto Angular e TypeScript.
 
 Busco oportunidades em desenvolvimento de software, especialmente na área **full-stack**, para contribuir com projetos reais e continuar evoluindo como desenvolvedor.
 
