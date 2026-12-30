@@ -103,7 +103,7 @@ Marketplace educacional de veículos com anúncios, filtros, autenticação, Pos
 
 ## Open source
 
-Tenho **8 pull requests mesclados** no [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar), sendo **7 de código** no front-end e **1 de documentação**. O projeto tem dezenas de contribuidores e um tech lead que revisa os PRs com comentários, correções e sugestões de melhoria.
+Tenho **10 pull requests mesclados** no [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar), sendo **8 de código** no front-end e **2 de documentação**. O projeto tem dezenas de contribuidores e um tech lead que revisa os PRs com comentários, correções e sugestões de melhoria.
 
 As contribuições envolvem Angular, TypeScript, Tailwind CSS, Git e Conventional Commits, em telas de cadastro, login e verificação de código (OTP), componentes reutilizáveis, navegação e validações.
 
