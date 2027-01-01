@@ -4,11 +4,11 @@
 
 # Hi, I'm Murilo
 
-**Full-stack developer** · Node.js, Python, React and REST APIs
+**Back-end and full-stack developer** · Node.js, TypeScript, Python, PostgreSQL and React
 
-I build web dashboards, API integrations and MCP servers. I developed a dashboard used to manage hundreds of marketplace listings at Maximus Tecidos.
+I build APIs, integrations, automations and web dashboards. Toledo, PR, Brazil · on-site, hybrid or remote.
 
-![Available for IT opportunities](https://img.shields.io/badge/Available_for-IT_opportunities-2EA44F?style=for-the-badge)
+![Open to internships](https://img.shields.io/badge/Open_to-internships-2EA44F?style=for-the-badge)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-murilosouzac-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murilosouzac/)
@@ -18,87 +18,48 @@ I build web dashboards, API integrations and MCP servers. I developed a dashboar
 
 ## About me
 
-I'm a **graduate of IFPR**, where I completed both high school and a technical program in **Web Development (Informática para Internet)** in December 2026. I also attended UTFPR as a special student in Internet Systems in 2026 and have confirmed enrollment in **Systems Analysis and Development (ADS) at Biopark**, starting in 2027.
+I hold a **technical degree in Internet Informatics from IFPR** (completed alongside high school) and I start a **Systems Analysis and Development degree at Faculdade Donaduzzi (Biopark) in February 2027**, with enrollment confirmed. In 2026, I also took courses at UTFPR as a non-degree student in the Internet Systems program.
 
-I have professional experience in full-stack development, API integrations and process automation. At Maximus Tecidos, I built an internal dashboard used to manage hundreds of marketplace listings and implemented an MCP server integrated with marketplace APIs.
+I have experience with full-stack development, API integration and process automation. I'm looking for a software development internship where I can contribute to real products and keep growing as part of a team.
 
-I also contribute to open-source projects, with **8 merged pull requests** in Calendar, a collaborative project built with Angular and TypeScript.
+## Experience
 
-I'm currently seeking opportunities in software development, particularly **full-stack development**, where I can contribute to real-world projects and continue growing as a developer.
+**Software Development and Automation Intern · Maximus Tecidos** (Sep – Dec 2026)
 
-## Professional experience
+- Developed an internal dashboard with Node.js, Python and SQL databases to manage hundreds of marketplace listings.
+- Implemented an MCP server integrated with the APIs of Mercado Livre and other platforms.
+- Answered customer messages on marketplaces and WhatsApp.
 
-**Former Intern at Maximus Tecidos** (Sep 28, 2026 – Dec 15, 2026)
+**Administrative Support Intern · Caixa Econômica Federal** (Jun 2026)
 
-- Built an internal dashboard in **Node.js and Python**, with **SQLite**, that manages **hundreds of listings** across several marketplaces. Before, managing them meant logging in to each platform separately. Now the team can publish, edit, pause and delete listings, control inventory, answer customers through chat, reply to questions and reviews, and track clicks, visits and sales, all in one place.
-- Implemented an **MCP server** (Model Context Protocol) integrated with the Mercado Livre APIs and other marketplaces. Through MCP, Claude runs dashboard operations and generates analyses to support product, pricing and sales management.
+- Organized documents and assisted customers in person, guiding them through Caixa's processes, apps and websites.
 
-## Technologies
+## Open source
 
-**Languages**
+**11 merged pull requests across 2 projects** (9 code and 2 documentation).
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-**Front-end**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Back-end**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**DevOps, testing and tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-
-**Also familiar with**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Currently learning**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+| Project | Stack | Merged PRs | Contributions |
+| --- | --- | --- | --- |
+| [VCFG](https://github.com/vcfg-labs/vcfg) | Python, Git | 1 | Fixed the sorting of release candidate and patch versions in the compatibility table ([#82](https://github.com/vcfg-labs/vcfg/pull/82)) |
+| [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar) | Angular, TypeScript, Tailwind CSS, Git, Conventional Commits | 10 | Sign-up, login and OTP verification screens, sidebar, toolbar, event modal, refactoring and documentation |
 
 ## Featured projects
 
 ### [Gym Membership Payments](https://github.com/murilosouzac/gym-membership-payments)
 
-Gym subscription demo built with Node.js, Express, Stripe and PostgreSQL. Includes Checkout, Billing Portal, webhooks with signature validation and idempotency, and automated tests with Jest and Supertest.
+Gym subscription demo built with Node.js, Express, Stripe and PostgreSQL. It includes Checkout, Billing Portal, webhooks with signature verification and idempotency, plus tests with Jest and Supertest.
 
 [Demo](https://academia-com-pagamentos.onrender.com/)
 
-### [Flight Monitoring Dashboard](https://github.com/SN-2026-MuriloSC/flight-monitoring-dashboard)
+### [Flight Monitoring Dashboard](https://github.com/murilosouzac/flight-monitoring-dashboard)
 
-Python ETL pipeline that collects SIROS/ANAC data, deduplicates records and writes to Supabase PostgreSQL. GitHub Actions runs four daily collections and a monthly import of ANAC's historical data.
+Python ETL pipeline that collects data from Brazil's SIROS/ANAC, deduplicates records and stores them in Supabase PostgreSQL. GitHub Actions runs four collections a day and a monthly import of ANAC historical data.
 
 [Demo](https://sirosdashboard.vercel.app/)
 
 ### [Solar CME Monitor](https://github.com/murilosouzac/cme-dashboard)
 
-React dashboard for monitoring coronal mass ejections with NASA DONKI data, history stored in PostgreSQL, and a TypeScript Edge Function that queries the API.
+React dashboard for tracking coronal mass ejections with NASA DONKI data, history stored in PostgreSQL and a TypeScript Edge Function that queries the API.
 
 [Demo](https://solar-cme-monitor.vercel.app/)
 
@@ -108,11 +69,45 @@ Educational vehicle marketplace with listings, filters, authentication, PostgreS
 
 [Demo](https://mgmotorss.vercel.app/MG-INICIO/inicio.html)
 
-## Open source
+## Tech stack
 
-I have **8 merged pull requests** in [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar): **7 code** PRs on the front-end and **1 documentation** PR. The project has dozens of contributors and a tech lead who reviews PRs with comments, fixes and improvement suggestions.
+**Languages**
 
-My contributions involve Angular, TypeScript, Tailwind CSS, Git and Conventional Commits, across sign-up, login and verification code (OTP) screens, reusable components, navigation and validations.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+
+**Back-end and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**Front-end**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Testing, DevOps and tools**
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+**Also familiar with:** C, Bash, MySQL, Flutter and Dart · **Currently learning:** Next.js
+
+**Languages spoken:** Portuguese (native) and English (B2+)
 
 ## Contact
 
