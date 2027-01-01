@@ -65,7 +65,7 @@ React dashboard for tracking coronal mass ejections with NASA DONKI data, histor
 
 ### [MGMOTORS](https://github.com/murilosouzac/MGMOTORS)
 
-Educational vehicle marketplace with listings, filters, authentication, PostgreSQL with RLS, private Storage, real-time chat and an admin panel.
+Vehicle marketplace with listings, filters, authentication, PostgreSQL with RLS, private Storage, real-time chat and an admin panel.
 
 [Demo](https://mgmotorss.vercel.app/MG-INICIO/inicio.html)
 
@@ -115,4 +115,4 @@ Educational vehicle marketplace with listings, filters, authentication, PostgreS
 - [LinkedIn](https://www.linkedin.com/in/murilosouzac/)
 - [candidomurilo809@gmail.com](mailto:candidomurilo809@gmail.com)
 
-> The public demos are educational projects. Demo data, users and transactions are documented in each project's README.
+> The demos use sample data. Details are in each project's README.
