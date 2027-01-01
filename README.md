@@ -4,11 +4,11 @@
 
 # Olá, eu sou o Murilo
 
-**Desenvolvedor full-stack** · Node.js, Python, React e APIs REST
+**Desenvolvedor back-end e full-stack** · Node.js, TypeScript, Python, PostgreSQL e React
 
-Construo painéis web, integrações com APIs e servidores MCP. Desenvolvi um painel utilizado na gestão de centenas de anúncios de marketplaces na Maximus Tecidos.
+Construo APIs, integrações, automações e painéis web. Toledo, PR · presencial, híbrido ou remoto.
 
-![Disponível para oportunidades em TI](https://img.shields.io/badge/Dispon%C3%ADvel_para-oportunidades_em_TI-2EA44F?style=for-the-badge)
+![Disponível para estágio](https://img.shields.io/badge/Dispon%C3%ADvel_para-est%C3%A1gio-2EA44F?style=for-the-badge)
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-murilosouzac-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murilosouzac/)
@@ -18,72 +18,40 @@ Construo painéis web, integrações com APIs e servidores MCP. Desenvolvi um pa
 
 ## Sobre mim
 
-Sou **Técnico em Informática para Internet pelo IFPR**, com Ensino Médio concluído. Também fui aluno especial em Sistemas para Internet na UTFPR, em 2026, e tenho matrícula confirmada em **Análise e Desenvolvimento de Sistemas no Biopark, com início em 2027**.
+Sou **Técnico em Informática para Internet pelo IFPR** e começo **Análise e Desenvolvimento de Sistemas na Faculdade Donaduzzi (Biopark) em fevereiro de 2027**, com matrícula confirmada. Em 2026, também fui aluno especial em Sistemas para Internet na UTFPR.
 
-Tenho experiência profissional com desenvolvimento full-stack, integração de APIs e automação de processos. Na Maximus Tecidos, desenvolvi um painel interno utilizado na gestão de centenas de anúncios em marketplaces e implementei um servidor MCP integrado às APIs dessas plataformas.
+Tenho experiência com desenvolvimento full-stack, integração de APIs e automação de processos. Busco um estágio em desenvolvimento de software para contribuir com produtos reais e continuar evoluindo em equipe.
 
-Também contribuo com projetos open source, com **10 pull requests mesclados** em um projeto Angular e TypeScript.
+## Experiência
 
-Busco oportunidades em desenvolvimento de software, especialmente na área **full-stack**, para contribuir com projetos reais e continuar evoluindo como desenvolvedor.
+**Estagiário de Desenvolvimento de Software e Automação · Maximus Tecidos** (set. a dez. 2026)
 
-## Tecnologias
+- Desenvolvi um painel interno em Node.js, Python e banco de dados SQL para a gestão de centenas de anúncios em marketplaces.
+- Implementei um servidor MCP integrado às APIs do Mercado Livre e de outras plataformas.
+- Atendi clientes por mensagem nos marketplaces e no WhatsApp.
 
-**Linguagens**
+**Estagiário de apoio administrativo · Caixa Econômica Federal** (jun. 2026)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+- Organizei documentos e atendi clientes presencialmente, orientando sobre processos, aplicativos e sites da Caixa.
 
-**Front-end**
+## Open source
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+**11 pull requests mesclados em 2 projetos** (9 de código e 2 de documentação).
 
-**Back-end**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Bancos de dados**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**DevOps, testes e ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-
-**Também conheço**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Em aprendizado**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+| Projeto | PRs mesclados | Contribuições |
+| --- | --- | --- |
+| [VCFG](https://github.com/vcfg-labs/vcfg) | 1 | Correção da ordenação de versões *release candidate* e *patch* na tabela de compatibilidade ([#82](https://github.com/vcfg-labs/vcfg/pull/82)) |
+| [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar) | 10 | Telas de cadastro, login e verificação OTP, barra lateral, toolbar, modal de eventos, refatorações e documentação |
 
 ## Projetos em destaque
 
 ### [Gym Membership Payments](https://github.com/murilosouzac/gym-membership-payments)
 
-Demo de assinaturas para academias com Node.js, Express, Stripe e PostgreSQL. Inclui Checkout, Billing Portal, webhooks com validação de assinatura e idempotência e testes automatizados com Jest e Supertest.
+Demo de assinaturas para academias com Node.js, Express, Stripe e PostgreSQL. Inclui Checkout, Billing Portal, webhooks com validação de assinatura e idempotência, além de testes com Jest e Supertest.
 
 [Demo](https://academia-com-pagamentos.onrender.com/)
 
-### [Flight Monitoring Dashboard](https://github.com/SN-2026-MuriloSC/flight-monitoring-dashboard)
+### [Flight Monitoring Dashboard](https://github.com/murilosouzac/flight-monitoring-dashboard)
 
 Pipeline ETL em Python que coleta dados do SIROS/ANAC, deduplica registros e grava no Supabase PostgreSQL. O GitHub Actions executa quatro coletas diárias e uma importação mensal do histórico da ANAC.
 
@@ -91,7 +59,7 @@ Pipeline ETL em Python que coleta dados do SIROS/ANAC, deduplica registros e gra
 
 ### [Solar CME Monitor](https://github.com/murilosouzac/cme-dashboard)
 
-Painel em React para monitorar ejeções de massa coronal com dados da NASA DONKI, histórico persistido no PostgreSQL e uma Edge Function em TypeScript para consultar a API.
+Painel em React para monitorar ejeções de massa coronal com dados da NASA DONKI, histórico no PostgreSQL e uma Edge Function em TypeScript para consultar a API.
 
 [Demo](https://solar-cme-monitor.vercel.app/)
 
@@ -101,11 +69,45 @@ Marketplace educacional de veículos com anúncios, filtros, autenticação, Pos
 
 [Demo](https://mgmotorss.vercel.app/MG-INICIO/inicio.html)
 
-## Open source
+## Tecnologias
 
-Tenho **10 pull requests mesclados** no [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar), sendo **8 de código** no front-end e **2 de documentação**. O projeto tem dezenas de contribuidores e um tech lead que revisa os PRs com comentários, correções e sugestões de melhoria.
+**Linguagens**
 
-As contribuições envolvem Angular, TypeScript, Tailwind CSS, Git e Conventional Commits, em telas de cadastro, login e verificação de código (OTP), componentes reutilizáveis, navegação e validações.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+
+**Back-end e dados**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**Front-end**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Testes, DevOps e ferramentas**
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+**Também conheço:** C, Bash, MySQL, Flutter e Dart · **Em aprendizado:** Next.js
+
+**Idiomas:** Português (nativo) e Inglês (B2+)
 
 ## Contato
 
