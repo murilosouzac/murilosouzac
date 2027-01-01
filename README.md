@@ -38,10 +38,10 @@ Tenho experiência com desenvolvimento full-stack, integração de APIs e automa
 
 **11 pull requests mesclados em 2 projetos** (9 de código e 2 de documentação).
 
-| Projeto | PRs mesclados | Contribuições |
-| --- | --- | --- |
-| [VCFG](https://github.com/vcfg-labs/vcfg) | 1 | Correção da ordenação de versões *release candidate* e *patch* na tabela de compatibilidade ([#82](https://github.com/vcfg-labs/vcfg/pull/82)) |
-| [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar) | 10 | Telas de cadastro, login e verificação OTP, barra lateral, toolbar, modal de eventos, refatorações e documentação |
+| Projeto | Stack | PRs mesclados | Contribuições |
+| --- | --- | --- | --- |
+| [VCFG](https://github.com/vcfg-labs/vcfg) | Python, Git | 1 | Correção da ordenação de versões *release candidate* e *patch* na tabela de compatibilidade ([#82](https://github.com/vcfg-labs/vcfg/pull/82)) |
+| [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar) | Angular, TypeScript, Tailwind CSS, Git, Conventional Commits | 10 | Telas de cadastro, login e verificação OTP, barra lateral, toolbar, modal de eventos, refatorações e documentação |
 
 ## Projetos em destaque
 
