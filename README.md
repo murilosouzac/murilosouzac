@@ -65,7 +65,7 @@ Painel em React para monitorar ejeções de massa coronal com dados da NASA DONK
 
 ### [MGMOTORS](https://github.com/murilosouzac/MGMOTORS)
 
-Marketplace educacional de veículos com anúncios, filtros, autenticação, PostgreSQL com RLS, Storage privado, chat em tempo real e painel administrativo.
+Marketplace de veículos com anúncios, filtros, autenticação, PostgreSQL com RLS, Storage privado, chat em tempo real e painel administrativo.
 
 [Demo](https://mgmotorss.vercel.app/MG-INICIO/inicio.html)
 
@@ -115,4 +115,4 @@ Marketplace educacional de veículos com anúncios, filtros, autenticação, Pos
 - [LinkedIn](https://www.linkedin.com/in/murilosouzac/)
 - [candidomurilo809@gmail.com](mailto:candidomurilo809@gmail.com)
 
-> As demos públicas são projetos educacionais. Dados, usuários e transações de demonstração estão documentados nos READMEs de cada projeto.
+> As demos usam dados de demonstração. Detalhes no README de cada projeto.
